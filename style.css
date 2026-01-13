@@ -1,0 +1,54 @@
+* {
+margin:0;
+padding:0;
+}
+
+body {
+font-family:Arial;
+}
+
+.header {
+background:#333;
+color:white;
+position:fixed;
+width:100%;
+top:0;
+}
+
+.header ul {
+list-style:none;
+display:flex;
+}
+
+.header a {
+color:white;
+text-decoration:none;
+padding:15px;
+display:block;
+}
+
+.section {
+padding:80px 20px;
+text-align:center;
+min-height:400px;
+}
+
+#home {
+background:#4a90e2;
+color:white;
+}
+
+#about {
+background:#f4f4f4;
+}
+
+#project {
+background:white;
+}
+
+.box {
+background:#ddd;
+margin:20px;
+padding:20px;
+display:inline-block;
+}
